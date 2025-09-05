@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Criar Novo Projeto</title>
+</head>
+<body>
+    <h1>Criar Novo Projeto</h1>
+
+    <form th:action="@{/projetos/novo}" th:object="${projeto}" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" th:field="*{nome}" required />
+        
+        <label for="responsavel">Responsável:</label>
+        <input type="text" id="responsavel" th:field="*{responsavel}" required />
+
+        <label for="dataCriacao"> Data Criação:</label>
+        <input type="text" id="dataCriacao" th:fiel="*{dataCriacao}" required >
+
+        <button type="submit">Salvar Projeto</button>
+    </form>
+</body>
+</html>
